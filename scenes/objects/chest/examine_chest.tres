@@ -1,9 +1,0 @@
-[gd_resource type="Resource" script_class="ExamineInteraction" load_steps=2 format=3 uid="uid://ksrpqkvu2n05"]
-
-[ext_resource type="Script" uid="uid://cshy06w3mspr" path="res://scripts/interactions/examine_interaction.gd" id="1_aie2w"]
-
-[resource]
-script = ExtResource("1_aie2w")
-description = "Examine the chest?"
-on_success_message = "It is a huge chest. "
-metadata/_custom_type_script = "uid://cshy06w3mspr"
