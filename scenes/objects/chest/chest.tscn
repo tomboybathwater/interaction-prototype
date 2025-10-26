@@ -1,0 +1,28 @@
+[gd_scene load_steps=6 format=3 uid="uid://cwg18qprfd582"]
+
+[ext_resource type="Texture2D" uid="uid://btxxctb46rpie" path="res://assets/sprites/Chest.png" id="1_yv7tv"]
+[ext_resource type="Script" uid="uid://d5073yrurkmm" path="res://scripts/components/interactable_component.gd" id="2_vmxm4"]
+[ext_resource type="Script" uid="uid://dion3r43xiw7a" path="res://scripts/interactions/interaction_resource.gd" id="3_rqprm"]
+[ext_resource type="Resource" uid="uid://ksrpqkvu2n05" path="res://scenes/objects/chest/examine_chest.tres" id="4_umtkn"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_vmxm4"]
+size = Vector2(32, 28)
+
+[node name="Chest" type="StaticBody2D"]
+collision_layer = 128
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture_filter = 1
+scale = Vector2(2, 2)
+texture = ExtResource("1_yv7tv")
+region_enabled = true
+region_rect = Rect2(16, 18, 16, 14)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_vmxm4")
+
+[node name="InteractableComponent" type="Node2D" parent="."]
+script = ExtResource("2_vmxm4")
+interactions = Array[ExtResource("3_rqprm")]([ExtResource("4_umtkn")])
+default_interaction = ExtResource("4_umtkn")
+metadata/_custom_type_script = "uid://d5073yrurkmm"
